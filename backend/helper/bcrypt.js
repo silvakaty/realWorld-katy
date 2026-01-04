@@ -1,4 +1,4 @@
-const bcrypt = require("bcrypt");
+const bcrypt = require('bcryptjs');
 
 module.exports.bcryptHash = async (password) => {
   return bcrypt.hash(password, 10);

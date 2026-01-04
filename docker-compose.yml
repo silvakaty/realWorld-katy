@@ -1,4 +1,3 @@
-version: '3.7'
 
 services:
   realworld:
@@ -13,7 +12,7 @@ services:
       - ${PREFIX}_DB_HOSTNAME=postgres
       - ${PREFIX}_DB_DIALECT=postgres
     ports:
-      - "${PORT}:3001"
+      - '${PORT}:3001'
     depends_on:
       - postgres
 
@@ -23,10 +22,9 @@ services:
     environment:
       - POSTGRES_USER=${POSTGRES_USER}
       - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
-      - POSTGRES_DB=realworld
+      - POSTGRES_DB=conduit
     volumes:
       - realworld-data:/var/lib/postgresql/data/
 
 volumes:
   realworld-data:
-
